@@ -1,1 +1,1 @@
-:)
+**Not sure where to start?**  Check out the [App Structure Overview](App-Structure-Overview) to get a birds-eye-view of The Caf App's tech stack.
