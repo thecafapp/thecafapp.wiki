@@ -35,3 +35,9 @@ Points are a score tied to each [user](#users) that is a representation of that 
 > _This is a stub that should be expanded upon._
 
 Badges are an **in-beta** award system that for the moment only works by manually assigning badges to a [user](#users) in the [admin panel](Frontend-Pages#admin-panel) but will hopefully hook in by either Lambdas or [Serverless Functions](App-Structure-Overview#serverless-backend) in the future to be automatically assigned to certain actions.  Badges can be seen in the UI on a user's [profile page](Frontend-Pages#user-profile).
+
+## Memos
+
+> _This is a stub that should be expanded upon._
+
+Memos are the messages that are displayed as announcements on the [homepage](Frontend-Pages#homepage) directly above the "Other Dining" section.  They are designed to announce downtime, schedule changes, and other such things.  
