@@ -6,6 +6,18 @@ A user is a [Firebase](https://firebase.com)-registered account whose data is st
 
 ## Meal Ratings
 
-Meal ratings are a representation of a single [user](#users)'s overall opinion of the foods they ate during a [mealtime](#mealtimes) at the Caf.  They are stored in [MongoDB](https://mongodb.com) during the mealtime they are associated with, and are transitioned via [AWS Lambda](App-Structure-Overview#long-term-data-storage) to a long-term storage solution after the mealtime ends.
+A "meal rating" may refer to one of two things:
+
+1. A representation of a single [user](#users)'s overall opinion of the foods they ate during a [mealtime](#mealtimes) at the Caf
+2. The overall calculated average of all users' ratings of a mealtime
+
+Both types of meal ratings are stored in [MongoDB](https://mongodb.com) during the mealtime they are associated with, and the overall average is transferred via [AWS Lambda](App-Structure-Overview#long-term-data-storage) to a long-term storage solution after the mealtime ends.
 
 ## Food Ratings
+
+A "food rating" may refer to one of two things:
+
+1. A singular rating of a menu item as submitted by a [user](#users)
+2. The overall calculated average rating of a menu item from all ratings ever given of that item
+
+When a food rating is submitted by a user, it is instantly averaged into the existing value of that menu item's current rating.  Averaged food ratings are stored long-term in [MongoDB](https://mongodb.com) and are also archived at the end of each meal in [long-term storage](App-Structure-Overview#long-term-data-storage) for the purpose of tracking menu item popularity over time.
