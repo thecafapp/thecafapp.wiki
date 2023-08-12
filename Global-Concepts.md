@@ -21,3 +21,7 @@ A "food rating" may refer to one of two things:
 2. The overall calculated average rating of a menu item from all ratings ever given of that item
 
 When a food rating is submitted by a user, it is instantly averaged into the existing value of that menu item's current rating.  Averaged food ratings are stored long-term in [MongoDB](https://mongodb.com) and are also archived at the end of each meal in [long-term storage](App-Structure-Overview#long-term-data-storage) for the purpose of tracking menu item popularity over time.
+
+## Mealtimes
+
+A mealtime is either breakfast, lunch, or dinner.  The data associated with a mealtime includes average [meal rating](#meal-ratings), number of meal ratings, menu items, name, and start and end times.  The base data for mealtimes is fetched directly with a [web scraper](Web-Scraping-Policies) that goes to MC's website.  Mealtime data is archived in [long-term storage](App-Structure-Overview#long-term-data-storage).
