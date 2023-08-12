@@ -1,0 +1,1 @@
+**Confused about something?**  Use the [Global Concepts](Global-Concepts) page for reference, or go [file an issue](https://github.com/micahlt/thecafapp/issues/new).
